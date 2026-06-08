@@ -1,0 +1,16 @@
+[package]
+name = "audio-effects"
+version = "0.1.0"
+edition = "2021"
+description = "Audio Effects — Foundry Tools desktop app"
+authors = ["Ross Ward"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+
+[[bin]]
+name = "audio-effects"
+path = "src/main.rs"
